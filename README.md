@@ -4,7 +4,7 @@ Tekan satu tombol, ESP32-CAM memotret benda di depannya, foto JPEG
 dikirim lewat WiFi ke Gemini, dan jawabannya muncul di Serial
 Monitor dalam Bahasa Indonesia, maksimal dua kalimat.
 
-Video: link menyusul setelah upload.
+Video: https://youtube.com/shorts/QqdBF8TwSl8
 
 ## Cara kerja
 
