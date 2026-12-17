@@ -1,4 +1,8 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/QqdBF8TwSl8
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+/*
  * Benda Ini Apa? ESP32-CAM + Gemini AI
  * Tekan tombol, kamera memotret, foto dikirim ke Gemini,
  * jawabannya muncul di Serial Monitor.
